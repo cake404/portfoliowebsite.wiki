@@ -1,5 +1,3 @@
-### Project
-
 | Column        | Type          | 
 | ------------- | ------------- |
 | Id            | bigint(20)    | 
