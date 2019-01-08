@@ -1,0 +1,1 @@
+![Website Landing Page](https://github.com/cake404/portfoliowebsite/blob/master/documents/View%20Designs/landingpage.PNG "Landing Page")
