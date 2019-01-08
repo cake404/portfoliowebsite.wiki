@@ -5,3 +5,4 @@
     * [Author](https://github.com/cake404/portfoliowebsite/wiki/Author-Model)
 * Views
     * [Landing Page](https://github.com/cake404/portfoliowebsite/wiki/Website-View)
+    * [Projects View](https://github.com/cake404/portfoliowebsite/wiki/Projects-View)
